@@ -1,0 +1,3 @@
+# Third-party notices
+
+The RUBRO W brand artwork was supplied by the requester. The original application package also bundles AndroidX, Material Components, Shizuku and related third-party resources. Those components were retained rather than stripped. Their respective license terms and attribution notices continue to apply. This repository does not claim ownership of third-party software or assets.
